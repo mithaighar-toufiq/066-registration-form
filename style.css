@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f0fdf4;color:#14532d}
+header{background:#166534;color:#fff;padding:20px 28px;display:flex;gap:14px;align-items:center}.logo{width:50px;height:50px;background:#fff;border-radius:10px;padding:5px}
+h1{margin:0;font-size:24px}header p{margin:3px 0;color:#bbf7d0}
+main{max-width:900px;margin:24px auto;padding:0 16px;display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+.card{background:#fff;border:1px solid #bbf7d0;border-radius:12px;padding:22px}label{display:block;margin:14px 0 4px;font-weight:700}
+input,select{width:100%;padding:11px;border:1px solid #86efac;border-radius:7px;font-size:15px}
+.err{color:#dc2626;font-size:13px;min-height:16px}.ok{border-color:#16a34a}.bad{border-color:#dc2626}
+button{background:#166534;color:#fff;border:0;padding:13px 22px;border-radius:8px;font-size:16px;cursor:pointer;width:100%;margin-top:14px}
+.meter{height:9px;background:#e5e7eb;border-radius:99px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:#dc2626}
+footer{text-align:center;padding:22px;color:#166534}@media(max-width:720px){main{grid-template-columns:1fr}}

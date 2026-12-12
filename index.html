@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#66 Registration Form — Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg class="logo" viewBox="0 0 64 64"><circle cx="32" cy="22" r="11" fill="#166534"/><path d="M12 54c3-12 11-17 20-17s17 5 20 17" fill="#16a34a"/><path d="M42 30l5 5 9-10" fill="none" stroke="#f59e0b" stroke-width="5"/></svg>
+<div><h1>#66 Registration Form</h1><p>Beginner &middot; Validated sign-up form</p></div></header>
+<main><form class="card" id="form" novalidate>
+<label>Full name<input id="name" autocomplete="name" placeholder="e.g. Mithaighar Toufiq"></label><div class="err" id="e-name"></div>
+<label>Email<input id="email" type="email" autocomplete="email" placeholder="you@example.com"></label><div class="err" id="e-email"></div>
+<label>Phone (10-digit Indian mobile)<input id="phone" inputmode="numeric" placeholder="9876543210"></label><div class="err" id="e-phone"></div>
+<label>Date of birth<input id="dob" type="date"></label><div class="err" id="e-dob"></div>
+<label>Password<input id="pw" type="password" autocomplete="new-password"></label>
+<div class="meter"><i id="meter"></i></div><div class="err" id="e-pw"></div>
+<label>Confirm password<input id="pw2" type="password" autocomplete="new-password"></label><div class="err" id="e-pw2"></div>
+<label>City<input id="city" placeholder="Tadipatri"></label><div class="err" id="e-city"></div>
+<label><input type="checkbox" id="terms" style="width:auto"> I agree to the terms</label><div class="err" id="e-terms"></div>
+<button type="submit">Register</button><p style="font-size:13px;color:#475569">Privacy: your plain password is never stored. Only a SHA-256 hash is kept in localStorage for this demo, and even that should not be done in a real product — real apps hash on a server.</p>
+</form>
+<aside class="card"><h2>Registration Summary</h2><div id="summary"><p>Fill the form and submit. Your summary will appear here.</p></div>
+<button id="clear" style="background:#374151">Clear Saved Registration</button></aside></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
